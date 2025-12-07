@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    padding: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    background-image: url("background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: overlay;
+    justify-content: center;
+    height: 380px;
+}
+
+
+.signin_box {
+    padding-top: 150px;
+    background-color: transparent;
+    padding: 30px 20px;
+    border-radius: 15px;
+    border: none;
+    width: 280px;
+    box-shadow: 0 4px 10px black;
+    height: 350px;
+}
+
+.signin_box h2 {
+    color: white;
+    margin-bottom: 30px;
+    font-weight: 900;
+    font-size: 25px;
+    text-align: center;
+}
+
+.signin_box label {
+    font-size: 13px;
+    color: white;
+    margin-left: 20px;
+}
+
+.enter {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    box-shadow: 1px 2px 5px black;
+    margin-left: 20px;
+    color: white;
+    background-color: transparent;
+}
+
+.pass {
+    font-size: 13px;
+    margin-top: 20px;
+    color: white;
+}
+
+.signin_box button {
+    width: 60%;
+    background-color: #52bcaf;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    cursor: pointer;
+    margin-top: 40px;
+    margin-left: 50px;
+    box-shadow: 1px 2px 5px black;
+}
+
+.signin_box button:hover {
+    color: black;
+    background-color: white;
+}
+
+#message {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 13px;
+    text-align: center;
+}
